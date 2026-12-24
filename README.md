@@ -1,10 +1,14 @@
-<p align="center"><img src="IrisEQ%20Icon%204%20mic.png" width="128" alt="IrisEQ microphone equalizer icon"></p>
+
+
+<!-- <p align="center"><img src="IrisEQ%20Icon%204%20mic.png" width="128" alt="IrisEQ microphone equalizer icon"></p> -->
 
 <h1 align="center">IrisEQ: Free Microphone Equalizer and Voice Changer for Windows</h1>
 
 <p align="center">A 9-band mic EQ, voice effects, noise cleanup and a virtual microphone for Discord, OBS, Zoom, Teams and games.</p>
 
----
+![Alt text](https://github.com/IrisEQ/.github/blob/main/Preview-IrisEQ.png?raw=true)
+
+
 
 ## Table of contents
 1. [What is IrisEQ?](#what-is-iriseq)
