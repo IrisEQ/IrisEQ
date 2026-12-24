@@ -1,7 +1,7 @@
 [Setup]
 AppId=IrisEQ.InterCentury
 AppName=IrisEQ
-AppVersion={#Ver}
+AppVersion={#AppVer}
 DefaultDirName={autopf}\IrisEQ
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
@@ -10,7 +10,7 @@ LicenseFile=license.txt
 SetupIconFile=..\IrisEQ Icon 4 mic.ico
 UninstallDisplayIcon={app}\IrisEQ.exe
 OutputDir=..\setup-bin
-OutputBaseFilename=IrisEQ-{#Ver}-setup
+OutputBaseFilename=IrisEQ-{#AppVer}-setup
 
 [Tasks]
 Name: desktopicon; Description: "Create a desktop shortcut"
